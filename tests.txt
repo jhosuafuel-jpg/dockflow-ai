@@ -1,0 +1,40 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 21 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: staticfiles
+  Apply all migrations: contenttypes, terminal
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying terminal.0001_initial...test_configure_simulate_query_and_compare (terminal.tests.AppTests.test_configure_simulate_query_and_compare) ... ok
+test_crud_and_run (terminal.tests.AppTests.test_crud_and_run) ... ok
+test_csrf (terminal.tests.AppTests.test_csrf) ... ok
+test_history (terminal.tests.AppTests.test_history) ... ok
+test_invalid_command_rolls_back (terminal.tests.AppTests.test_invalid_command_rolls_back) ... ok
+test_model_validation (terminal.tests.AppTests.test_model_validation) ... ok
+test_stale_query (terminal.tests.AppTests.test_stale_query) ... ok
+test_template (terminal.tests.AppTests.test_template) ... ok
+test_api_plan (terminal.tests.EngineTests.test_api_plan) ... ok
+test_capacity_removes_wait (terminal.tests.EngineTests.test_capacity_removes_wait) ... ok
+test_closing_excludes_arrivals_at_boundary (terminal.tests.EngineTests.test_closing_excludes_arrivals_at_boundary) ... ok
+test_compound_order (terminal.tests.EngineTests.test_compound_order) ... ok
+test_cost_manual (terminal.tests.EngineTests.test_cost_manual) ... ok
+test_invalid_values (terminal.tests.EngineTests.test_invalid_values) ... ok
+test_manual_case (terminal.tests.EngineTests.test_manual_case) ... ok
+test_max_queue_does_not_count_after_closing (terminal.tests.EngineTests.test_max_queue_does_not_count_after_closing) ... ok
+test_nlp_orders (terminal.tests.EngineTests.test_nlp_orders) ... ok
+test_nonoverlapping_docks_and_fifo (terminal.tests.EngineTests.test_nonoverlapping_docks_and_fifo) ... ok
+test_reproducible_random (terminal.tests.EngineTests.test_reproducible_random) ... ok
+test_three_alternatives (terminal.tests.EngineTests.test_three_alternatives) ... ok
+test_upper_capacity_distinct (terminal.tests.EngineTests.test_upper_capacity_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.022s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).

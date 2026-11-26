@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "transport": "stdio",
+  "tools": [
+    "listar_modelos",
+    "configurar_modelo",
+    "ejecutar_simulacion",
+    "comparar_escenarios"
+  ],
+  "manual_wait": 15.0,
+  "completed": 3,
+  "scenarios": 3
+}

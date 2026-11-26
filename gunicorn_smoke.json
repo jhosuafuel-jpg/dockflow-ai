@@ -1,0 +1,27 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 8816
+  },
+  {
+    "path": "/static/style.css",
+    "status": 200,
+    "bytes": 7615
+  },
+  {
+    "path": "/static/app.js",
+    "status": 200,
+    "bytes": 20713
+  },
+  {
+    "path": "/health/",
+    "status": 200,
+    "bytes": 16
+  },
+  {
+    "path": "/api/models/",
+    "status": 200,
+    "bytes": 2033
+  }
+]

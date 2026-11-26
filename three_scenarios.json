@@ -1,0 +1,1483 @@
+{
+  "scenarios": [
+    {
+      "label": "Situación inicial",
+      "parameters": {
+        "trucks": 30,
+        "docks": 1,
+        "interval": 10.0,
+        "service": 25.0,
+        "horizon": 480.0,
+        "dock_cost": 12.0,
+        "wait_cost": 20.0,
+        "seed": 42,
+        "mode": "fixed"
+      },
+      "rows": [
+        {
+          "id": 1,
+          "arrival": 0.0,
+          "dock": 1,
+          "start": 0.0,
+          "end": 25.0,
+          "service": 25.0,
+          "wait": 0.0
+        },
+        {
+          "id": 2,
+          "arrival": 10.0,
+          "dock": 1,
+          "start": 25.0,
+          "end": 50.0,
+          "service": 25.0,
+          "wait": 15.0
+        },
+        {
+          "id": 3,
+          "arrival": 20.0,
+          "dock": 1,
+          "start": 50.0,
+          "end": 75.0,
+          "service": 25.0,
+          "wait": 30.0
+        },
+        {
+          "id": 4,
+          "arrival": 30.0,
+          "dock": 1,
+          "start": 75.0,
+          "end": 100.0,
+          "service": 25.0,
+          "wait": 45.0
+        },
+        {
+          "id": 5,
+          "arrival": 40.0,
+          "dock": 1,
+          "start": 100.0,
+          "end": 125.0,
+          "service": 25.0,
+          "wait": 60.0
+        },
+        {
+          "id": 6,
+          "arrival": 50.0,
+          "dock": 1,
+          "start": 125.0,
+          "end": 150.0,
+          "service": 25.0,
+          "wait": 75.0
+        },
+        {
+          "id": 7,
+          "arrival": 60.0,
+          "dock": 1,
+          "start": 150.0,
+          "end": 175.0,
+          "service": 25.0,
+          "wait": 90.0
+        },
+        {
+          "id": 8,
+          "arrival": 70.0,
+          "dock": 1,
+          "start": 175.0,
+          "end": 200.0,
+          "service": 25.0,
+          "wait": 105.0
+        },
+        {
+          "id": 9,
+          "arrival": 80.0,
+          "dock": 1,
+          "start": 200.0,
+          "end": 225.0,
+          "service": 25.0,
+          "wait": 120.0
+        },
+        {
+          "id": 10,
+          "arrival": 90.0,
+          "dock": 1,
+          "start": 225.0,
+          "end": 250.0,
+          "service": 25.0,
+          "wait": 135.0
+        },
+        {
+          "id": 11,
+          "arrival": 100.0,
+          "dock": 1,
+          "start": 250.0,
+          "end": 275.0,
+          "service": 25.0,
+          "wait": 150.0
+        },
+        {
+          "id": 12,
+          "arrival": 110.0,
+          "dock": 1,
+          "start": 275.0,
+          "end": 300.0,
+          "service": 25.0,
+          "wait": 165.0
+        },
+        {
+          "id": 13,
+          "arrival": 120.0,
+          "dock": 1,
+          "start": 300.0,
+          "end": 325.0,
+          "service": 25.0,
+          "wait": 180.0
+        },
+        {
+          "id": 14,
+          "arrival": 130.0,
+          "dock": 1,
+          "start": 325.0,
+          "end": 350.0,
+          "service": 25.0,
+          "wait": 195.0
+        },
+        {
+          "id": 15,
+          "arrival": 140.0,
+          "dock": 1,
+          "start": 350.0,
+          "end": 375.0,
+          "service": 25.0,
+          "wait": 210.0
+        },
+        {
+          "id": 16,
+          "arrival": 150.0,
+          "dock": 1,
+          "start": 375.0,
+          "end": 400.0,
+          "service": 25.0,
+          "wait": 225.0
+        },
+        {
+          "id": 17,
+          "arrival": 160.0,
+          "dock": 1,
+          "start": 400.0,
+          "end": 425.0,
+          "service": 25.0,
+          "wait": 240.0
+        },
+        {
+          "id": 18,
+          "arrival": 170.0,
+          "dock": 1,
+          "start": 425.0,
+          "end": 450.0,
+          "service": 25.0,
+          "wait": 255.0
+        },
+        {
+          "id": 19,
+          "arrival": 180.0,
+          "dock": 1,
+          "start": 450.0,
+          "end": 475.0,
+          "service": 25.0,
+          "wait": 270.0
+        },
+        {
+          "id": 20,
+          "arrival": 190.0,
+          "dock": 1,
+          "start": 475.0,
+          "end": 500.0,
+          "service": 25.0,
+          "wait": 285.0
+        },
+        {
+          "id": 21,
+          "arrival": 200.0,
+          "dock": 1,
+          "start": 500.0,
+          "end": 525.0,
+          "service": 25.0,
+          "wait": 300.0
+        },
+        {
+          "id": 22,
+          "arrival": 210.0,
+          "dock": 1,
+          "start": 525.0,
+          "end": 550.0,
+          "service": 25.0,
+          "wait": 315.0
+        },
+        {
+          "id": 23,
+          "arrival": 220.0,
+          "dock": 1,
+          "start": 550.0,
+          "end": 575.0,
+          "service": 25.0,
+          "wait": 330.0
+        },
+        {
+          "id": 24,
+          "arrival": 230.0,
+          "dock": 1,
+          "start": 575.0,
+          "end": 600.0,
+          "service": 25.0,
+          "wait": 345.0
+        },
+        {
+          "id": 25,
+          "arrival": 240.0,
+          "dock": 1,
+          "start": 600.0,
+          "end": 625.0,
+          "service": 25.0,
+          "wait": 360.0
+        },
+        {
+          "id": 26,
+          "arrival": 250.0,
+          "dock": 1,
+          "start": 625.0,
+          "end": 650.0,
+          "service": 25.0,
+          "wait": 375.0
+        },
+        {
+          "id": 27,
+          "arrival": 260.0,
+          "dock": 1,
+          "start": 650.0,
+          "end": 675.0,
+          "service": 25.0,
+          "wait": 390.0
+        },
+        {
+          "id": 28,
+          "arrival": 270.0,
+          "dock": 1,
+          "start": 675.0,
+          "end": 700.0,
+          "service": 25.0,
+          "wait": 405.0
+        },
+        {
+          "id": 29,
+          "arrival": 280.0,
+          "dock": 1,
+          "start": 700.0,
+          "end": 725.0,
+          "service": 25.0,
+          "wait": 420.0
+        },
+        {
+          "id": 30,
+          "arrival": 290.0,
+          "dock": 1,
+          "start": 725.0,
+          "end": 750.0,
+          "service": 25.0,
+          "wait": 435.0
+        }
+      ],
+      "arrived": 30,
+      "completed": 19,
+      "pending": 11,
+      "avg_wait": 217.5,
+      "max_queue": 18,
+      "utilization": 100.0,
+      "cost": 1829.3333333333333,
+      "finish": 750.0,
+      "queue_series": [
+        {
+          "time": 0.0,
+          "queue": 0
+        },
+        {
+          "time": 10.0,
+          "queue": 1
+        },
+        {
+          "time": 20.0,
+          "queue": 2
+        },
+        {
+          "time": 30.0,
+          "queue": 2
+        },
+        {
+          "time": 40.0,
+          "queue": 3
+        },
+        {
+          "time": 50.0,
+          "queue": 3
+        },
+        {
+          "time": 60.0,
+          "queue": 4
+        },
+        {
+          "time": 70.0,
+          "queue": 5
+        },
+        {
+          "time": 80.0,
+          "queue": 5
+        },
+        {
+          "time": 90.0,
+          "queue": 6
+        },
+        {
+          "time": 100.0,
+          "queue": 6
+        },
+        {
+          "time": 110.0,
+          "queue": 7
+        },
+        {
+          "time": 120.0,
+          "queue": 8
+        },
+        {
+          "time": 130.0,
+          "queue": 8
+        },
+        {
+          "time": 140.0,
+          "queue": 9
+        },
+        {
+          "time": 150.0,
+          "queue": 9
+        },
+        {
+          "time": 160.0,
+          "queue": 10
+        },
+        {
+          "time": 170.0,
+          "queue": 11
+        },
+        {
+          "time": 180.0,
+          "queue": 11
+        },
+        {
+          "time": 190.0,
+          "queue": 12
+        },
+        {
+          "time": 200.0,
+          "queue": 12
+        },
+        {
+          "time": 210.0,
+          "queue": 13
+        },
+        {
+          "time": 220.0,
+          "queue": 14
+        },
+        {
+          "time": 230.0,
+          "queue": 14
+        },
+        {
+          "time": 240.0,
+          "queue": 15
+        },
+        {
+          "time": 250.0,
+          "queue": 15
+        },
+        {
+          "time": 260.0,
+          "queue": 16
+        },
+        {
+          "time": 270.0,
+          "queue": 17
+        },
+        {
+          "time": 280.0,
+          "queue": 17
+        },
+        {
+          "time": 290.0,
+          "queue": 18
+        },
+        {
+          "time": 300.0,
+          "queue": 17
+        },
+        {
+          "time": 310.0,
+          "queue": 17
+        },
+        {
+          "time": 320.0,
+          "queue": 17
+        },
+        {
+          "time": 330.0,
+          "queue": 16
+        },
+        {
+          "time": 340.0,
+          "queue": 16
+        },
+        {
+          "time": 350.0,
+          "queue": 15
+        },
+        {
+          "time": 360.0,
+          "queue": 15
+        },
+        {
+          "time": 370.0,
+          "queue": 15
+        },
+        {
+          "time": 380.0,
+          "queue": 14
+        },
+        {
+          "time": 390.0,
+          "queue": 14
+        },
+        {
+          "time": 400.0,
+          "queue": 13
+        },
+        {
+          "time": 410.0,
+          "queue": 13
+        },
+        {
+          "time": 420.0,
+          "queue": 13
+        },
+        {
+          "time": 430.0,
+          "queue": 12
+        },
+        {
+          "time": 440.0,
+          "queue": 12
+        },
+        {
+          "time": 450.0,
+          "queue": 11
+        },
+        {
+          "time": 460.0,
+          "queue": 11
+        },
+        {
+          "time": 470.0,
+          "queue": 11
+        },
+        {
+          "time": 480.0,
+          "queue": 10
+        }
+      ]
+    },
+    {
+      "label": "Alternativa 1: capacidad",
+      "parameters": {
+        "trucks": 30,
+        "docks": 2,
+        "interval": 10.0,
+        "service": 25.0,
+        "horizon": 480.0,
+        "dock_cost": 12.0,
+        "wait_cost": 20.0,
+        "seed": 42,
+        "mode": "fixed"
+      },
+      "rows": [
+        {
+          "id": 1,
+          "arrival": 0.0,
+          "dock": 1,
+          "start": 0.0,
+          "end": 25.0,
+          "service": 25.0,
+          "wait": 0.0
+        },
+        {
+          "id": 2,
+          "arrival": 10.0,
+          "dock": 2,
+          "start": 10.0,
+          "end": 35.0,
+          "service": 25.0,
+          "wait": 0.0
+        },
+        {
+          "id": 3,
+          "arrival": 20.0,
+          "dock": 1,
+          "start": 25.0,
+          "end": 50.0,
+          "service": 25.0,
+          "wait": 5.0
+        },
+        {
+          "id": 4,
+          "arrival": 30.0,
+          "dock": 2,
+          "start": 35.0,
+          "end": 60.0,
+          "service": 25.0,
+          "wait": 5.0
+        },
+        {
+          "id": 5,
+          "arrival": 40.0,
+          "dock": 1,
+          "start": 50.0,
+          "end": 75.0,
+          "service": 25.0,
+          "wait": 10.0
+        },
+        {
+          "id": 6,
+          "arrival": 50.0,
+          "dock": 2,
+          "start": 60.0,
+          "end": 85.0,
+          "service": 25.0,
+          "wait": 10.0
+        },
+        {
+          "id": 7,
+          "arrival": 60.0,
+          "dock": 1,
+          "start": 75.0,
+          "end": 100.0,
+          "service": 25.0,
+          "wait": 15.0
+        },
+        {
+          "id": 8,
+          "arrival": 70.0,
+          "dock": 2,
+          "start": 85.0,
+          "end": 110.0,
+          "service": 25.0,
+          "wait": 15.0
+        },
+        {
+          "id": 9,
+          "arrival": 80.0,
+          "dock": 1,
+          "start": 100.0,
+          "end": 125.0,
+          "service": 25.0,
+          "wait": 20.0
+        },
+        {
+          "id": 10,
+          "arrival": 90.0,
+          "dock": 2,
+          "start": 110.0,
+          "end": 135.0,
+          "service": 25.0,
+          "wait": 20.0
+        },
+        {
+          "id": 11,
+          "arrival": 100.0,
+          "dock": 1,
+          "start": 125.0,
+          "end": 150.0,
+          "service": 25.0,
+          "wait": 25.0
+        },
+        {
+          "id": 12,
+          "arrival": 110.0,
+          "dock": 2,
+          "start": 135.0,
+          "end": 160.0,
+          "service": 25.0,
+          "wait": 25.0
+        },
+        {
+          "id": 13,
+          "arrival": 120.0,
+          "dock": 1,
+          "start": 150.0,
+          "end": 175.0,
+          "service": 25.0,
+          "wait": 30.0
+        },
+        {
+          "id": 14,
+          "arrival": 130.0,
+          "dock": 2,
+          "start": 160.0,
+          "end": 185.0,
+          "service": 25.0,
+          "wait": 30.0
+        },
+        {
+          "id": 15,
+          "arrival": 140.0,
+          "dock": 1,
+          "start": 175.0,
+          "end": 200.0,
+          "service": 25.0,
+          "wait": 35.0
+        },
+        {
+          "id": 16,
+          "arrival": 150.0,
+          "dock": 2,
+          "start": 185.0,
+          "end": 210.0,
+          "service": 25.0,
+          "wait": 35.0
+        },
+        {
+          "id": 17,
+          "arrival": 160.0,
+          "dock": 1,
+          "start": 200.0,
+          "end": 225.0,
+          "service": 25.0,
+          "wait": 40.0
+        },
+        {
+          "id": 18,
+          "arrival": 170.0,
+          "dock": 2,
+          "start": 210.0,
+          "end": 235.0,
+          "service": 25.0,
+          "wait": 40.0
+        },
+        {
+          "id": 19,
+          "arrival": 180.0,
+          "dock": 1,
+          "start": 225.0,
+          "end": 250.0,
+          "service": 25.0,
+          "wait": 45.0
+        },
+        {
+          "id": 20,
+          "arrival": 190.0,
+          "dock": 2,
+          "start": 235.0,
+          "end": 260.0,
+          "service": 25.0,
+          "wait": 45.0
+        },
+        {
+          "id": 21,
+          "arrival": 200.0,
+          "dock": 1,
+          "start": 250.0,
+          "end": 275.0,
+          "service": 25.0,
+          "wait": 50.0
+        },
+        {
+          "id": 22,
+          "arrival": 210.0,
+          "dock": 2,
+          "start": 260.0,
+          "end": 285.0,
+          "service": 25.0,
+          "wait": 50.0
+        },
+        {
+          "id": 23,
+          "arrival": 220.0,
+          "dock": 1,
+          "start": 275.0,
+          "end": 300.0,
+          "service": 25.0,
+          "wait": 55.0
+        },
+        {
+          "id": 24,
+          "arrival": 230.0,
+          "dock": 2,
+          "start": 285.0,
+          "end": 310.0,
+          "service": 25.0,
+          "wait": 55.0
+        },
+        {
+          "id": 25,
+          "arrival": 240.0,
+          "dock": 1,
+          "start": 300.0,
+          "end": 325.0,
+          "service": 25.0,
+          "wait": 60.0
+        },
+        {
+          "id": 26,
+          "arrival": 250.0,
+          "dock": 2,
+          "start": 310.0,
+          "end": 335.0,
+          "service": 25.0,
+          "wait": 60.0
+        },
+        {
+          "id": 27,
+          "arrival": 260.0,
+          "dock": 1,
+          "start": 325.0,
+          "end": 350.0,
+          "service": 25.0,
+          "wait": 65.0
+        },
+        {
+          "id": 28,
+          "arrival": 270.0,
+          "dock": 2,
+          "start": 335.0,
+          "end": 360.0,
+          "service": 25.0,
+          "wait": 65.0
+        },
+        {
+          "id": 29,
+          "arrival": 280.0,
+          "dock": 1,
+          "start": 350.0,
+          "end": 375.0,
+          "service": 25.0,
+          "wait": 70.0
+        },
+        {
+          "id": 30,
+          "arrival": 290.0,
+          "dock": 2,
+          "start": 360.0,
+          "end": 385.0,
+          "service": 25.0,
+          "wait": 70.0
+        }
+      ],
+      "arrived": 30,
+      "completed": 30,
+      "pending": 0,
+      "avg_wait": 35.0,
+      "max_queue": 6,
+      "utilization": 78.125,
+      "cost": 542.0,
+      "finish": 385.0,
+      "queue_series": [
+        {
+          "time": 0.0,
+          "queue": 0
+        },
+        {
+          "time": 10.0,
+          "queue": 0
+        },
+        {
+          "time": 20.0,
+          "queue": 1
+        },
+        {
+          "time": 30.0,
+          "queue": 1
+        },
+        {
+          "time": 40.0,
+          "queue": 1
+        },
+        {
+          "time": 50.0,
+          "queue": 1
+        },
+        {
+          "time": 60.0,
+          "queue": 1
+        },
+        {
+          "time": 70.0,
+          "queue": 2
+        },
+        {
+          "time": 80.0,
+          "queue": 2
+        },
+        {
+          "time": 90.0,
+          "queue": 2
+        },
+        {
+          "time": 100.0,
+          "queue": 2
+        },
+        {
+          "time": 110.0,
+          "queue": 2
+        },
+        {
+          "time": 120.0,
+          "queue": 3
+        },
+        {
+          "time": 130.0,
+          "queue": 3
+        },
+        {
+          "time": 140.0,
+          "queue": 3
+        },
+        {
+          "time": 150.0,
+          "queue": 3
+        },
+        {
+          "time": 160.0,
+          "queue": 3
+        },
+        {
+          "time": 170.0,
+          "queue": 4
+        },
+        {
+          "time": 180.0,
+          "queue": 4
+        },
+        {
+          "time": 190.0,
+          "queue": 4
+        },
+        {
+          "time": 200.0,
+          "queue": 4
+        },
+        {
+          "time": 210.0,
+          "queue": 4
+        },
+        {
+          "time": 220.0,
+          "queue": 5
+        },
+        {
+          "time": 230.0,
+          "queue": 5
+        },
+        {
+          "time": 240.0,
+          "queue": 5
+        },
+        {
+          "time": 250.0,
+          "queue": 5
+        },
+        {
+          "time": 260.0,
+          "queue": 5
+        },
+        {
+          "time": 270.0,
+          "queue": 6
+        },
+        {
+          "time": 280.0,
+          "queue": 6
+        },
+        {
+          "time": 290.0,
+          "queue": 6
+        },
+        {
+          "time": 300.0,
+          "queue": 5
+        },
+        {
+          "time": 310.0,
+          "queue": 4
+        },
+        {
+          "time": 320.0,
+          "queue": 4
+        },
+        {
+          "time": 330.0,
+          "queue": 3
+        },
+        {
+          "time": 340.0,
+          "queue": 2
+        },
+        {
+          "time": 350.0,
+          "queue": 1
+        },
+        {
+          "time": 360.0,
+          "queue": 0
+        },
+        {
+          "time": 370.0,
+          "queue": 0
+        },
+        {
+          "time": 380.0,
+          "queue": 0
+        },
+        {
+          "time": 390.0,
+          "queue": 0
+        },
+        {
+          "time": 400.0,
+          "queue": 0
+        },
+        {
+          "time": 410.0,
+          "queue": 0
+        },
+        {
+          "time": 420.0,
+          "queue": 0
+        },
+        {
+          "time": 430.0,
+          "queue": 0
+        },
+        {
+          "time": 440.0,
+          "queue": 0
+        },
+        {
+          "time": 450.0,
+          "queue": 0
+        },
+        {
+          "time": 460.0,
+          "queue": 0
+        },
+        {
+          "time": 470.0,
+          "queue": 0
+        },
+        {
+          "time": 480.0,
+          "queue": 0
+        }
+      ]
+    },
+    {
+      "label": "Alternativa 2: servicio ágil",
+      "parameters": {
+        "trucks": 30,
+        "docks": 1,
+        "interval": 10.0,
+        "service": 20.0,
+        "horizon": 480.0,
+        "dock_cost": 12.0,
+        "wait_cost": 20.0,
+        "seed": 42,
+        "mode": "fixed"
+      },
+      "rows": [
+        {
+          "id": 1,
+          "arrival": 0.0,
+          "dock": 1,
+          "start": 0.0,
+          "end": 20.0,
+          "service": 20.0,
+          "wait": 0.0
+        },
+        {
+          "id": 2,
+          "arrival": 10.0,
+          "dock": 1,
+          "start": 20.0,
+          "end": 40.0,
+          "service": 20.0,
+          "wait": 10.0
+        },
+        {
+          "id": 3,
+          "arrival": 20.0,
+          "dock": 1,
+          "start": 40.0,
+          "end": 60.0,
+          "service": 20.0,
+          "wait": 20.0
+        },
+        {
+          "id": 4,
+          "arrival": 30.0,
+          "dock": 1,
+          "start": 60.0,
+          "end": 80.0,
+          "service": 20.0,
+          "wait": 30.0
+        },
+        {
+          "id": 5,
+          "arrival": 40.0,
+          "dock": 1,
+          "start": 80.0,
+          "end": 100.0,
+          "service": 20.0,
+          "wait": 40.0
+        },
+        {
+          "id": 6,
+          "arrival": 50.0,
+          "dock": 1,
+          "start": 100.0,
+          "end": 120.0,
+          "service": 20.0,
+          "wait": 50.0
+        },
+        {
+          "id": 7,
+          "arrival": 60.0,
+          "dock": 1,
+          "start": 120.0,
+          "end": 140.0,
+          "service": 20.0,
+          "wait": 60.0
+        },
+        {
+          "id": 8,
+          "arrival": 70.0,
+          "dock": 1,
+          "start": 140.0,
+          "end": 160.0,
+          "service": 20.0,
+          "wait": 70.0
+        },
+        {
+          "id": 9,
+          "arrival": 80.0,
+          "dock": 1,
+          "start": 160.0,
+          "end": 180.0,
+          "service": 20.0,
+          "wait": 80.0
+        },
+        {
+          "id": 10,
+          "arrival": 90.0,
+          "dock": 1,
+          "start": 180.0,
+          "end": 200.0,
+          "service": 20.0,
+          "wait": 90.0
+        },
+        {
+          "id": 11,
+          "arrival": 100.0,
+          "dock": 1,
+          "start": 200.0,
+          "end": 220.0,
+          "service": 20.0,
+          "wait": 100.0
+        },
+        {
+          "id": 12,
+          "arrival": 110.0,
+          "dock": 1,
+          "start": 220.0,
+          "end": 240.0,
+          "service": 20.0,
+          "wait": 110.0
+        },
+        {
+          "id": 13,
+          "arrival": 120.0,
+          "dock": 1,
+          "start": 240.0,
+          "end": 260.0,
+          "service": 20.0,
+          "wait": 120.0
+        },
+        {
+          "id": 14,
+          "arrival": 130.0,
+          "dock": 1,
+          "start": 260.0,
+          "end": 280.0,
+          "service": 20.0,
+          "wait": 130.0
+        },
+        {
+          "id": 15,
+          "arrival": 140.0,
+          "dock": 1,
+          "start": 280.0,
+          "end": 300.0,
+          "service": 20.0,
+          "wait": 140.0
+        },
+        {
+          "id": 16,
+          "arrival": 150.0,
+          "dock": 1,
+          "start": 300.0,
+          "end": 320.0,
+          "service": 20.0,
+          "wait": 150.0
+        },
+        {
+          "id": 17,
+          "arrival": 160.0,
+          "dock": 1,
+          "start": 320.0,
+          "end": 340.0,
+          "service": 20.0,
+          "wait": 160.0
+        },
+        {
+          "id": 18,
+          "arrival": 170.0,
+          "dock": 1,
+          "start": 340.0,
+          "end": 360.0,
+          "service": 20.0,
+          "wait": 170.0
+        },
+        {
+          "id": 19,
+          "arrival": 180.0,
+          "dock": 1,
+          "start": 360.0,
+          "end": 380.0,
+          "service": 20.0,
+          "wait": 180.0
+        },
+        {
+          "id": 20,
+          "arrival": 190.0,
+          "dock": 1,
+          "start": 380.0,
+          "end": 400.0,
+          "service": 20.0,
+          "wait": 190.0
+        },
+        {
+          "id": 21,
+          "arrival": 200.0,
+          "dock": 1,
+          "start": 400.0,
+          "end": 420.0,
+          "service": 20.0,
+          "wait": 200.0
+        },
+        {
+          "id": 22,
+          "arrival": 210.0,
+          "dock": 1,
+          "start": 420.0,
+          "end": 440.0,
+          "service": 20.0,
+          "wait": 210.0
+        },
+        {
+          "id": 23,
+          "arrival": 220.0,
+          "dock": 1,
+          "start": 440.0,
+          "end": 460.0,
+          "service": 20.0,
+          "wait": 220.0
+        },
+        {
+          "id": 24,
+          "arrival": 230.0,
+          "dock": 1,
+          "start": 460.0,
+          "end": 480.0,
+          "service": 20.0,
+          "wait": 230.0
+        },
+        {
+          "id": 25,
+          "arrival": 240.0,
+          "dock": 1,
+          "start": 480.0,
+          "end": 500.0,
+          "service": 20.0,
+          "wait": 240.0
+        },
+        {
+          "id": 26,
+          "arrival": 250.0,
+          "dock": 1,
+          "start": 500.0,
+          "end": 520.0,
+          "service": 20.0,
+          "wait": 250.0
+        },
+        {
+          "id": 27,
+          "arrival": 260.0,
+          "dock": 1,
+          "start": 520.0,
+          "end": 540.0,
+          "service": 20.0,
+          "wait": 260.0
+        },
+        {
+          "id": 28,
+          "arrival": 270.0,
+          "dock": 1,
+          "start": 540.0,
+          "end": 560.0,
+          "service": 20.0,
+          "wait": 270.0
+        },
+        {
+          "id": 29,
+          "arrival": 280.0,
+          "dock": 1,
+          "start": 560.0,
+          "end": 580.0,
+          "service": 20.0,
+          "wait": 280.0
+        },
+        {
+          "id": 30,
+          "arrival": 290.0,
+          "dock": 1,
+          "start": 580.0,
+          "end": 600.0,
+          "service": 20.0,
+          "wait": 290.0
+        }
+      ],
+      "arrived": 30,
+      "completed": 24,
+      "pending": 6,
+      "avg_wait": 145.0,
+      "max_queue": 15,
+      "utilization": 100.0,
+      "cost": 1446.0,
+      "finish": 600.0,
+      "queue_series": [
+        {
+          "time": 0.0,
+          "queue": 0
+        },
+        {
+          "time": 10.0,
+          "queue": 1
+        },
+        {
+          "time": 20.0,
+          "queue": 1
+        },
+        {
+          "time": 30.0,
+          "queue": 2
+        },
+        {
+          "time": 40.0,
+          "queue": 2
+        },
+        {
+          "time": 50.0,
+          "queue": 3
+        },
+        {
+          "time": 60.0,
+          "queue": 3
+        },
+        {
+          "time": 70.0,
+          "queue": 4
+        },
+        {
+          "time": 80.0,
+          "queue": 4
+        },
+        {
+          "time": 90.0,
+          "queue": 5
+        },
+        {
+          "time": 100.0,
+          "queue": 5
+        },
+        {
+          "time": 110.0,
+          "queue": 6
+        },
+        {
+          "time": 120.0,
+          "queue": 6
+        },
+        {
+          "time": 130.0,
+          "queue": 7
+        },
+        {
+          "time": 140.0,
+          "queue": 7
+        },
+        {
+          "time": 150.0,
+          "queue": 8
+        },
+        {
+          "time": 160.0,
+          "queue": 8
+        },
+        {
+          "time": 170.0,
+          "queue": 9
+        },
+        {
+          "time": 180.0,
+          "queue": 9
+        },
+        {
+          "time": 190.0,
+          "queue": 10
+        },
+        {
+          "time": 200.0,
+          "queue": 10
+        },
+        {
+          "time": 210.0,
+          "queue": 11
+        },
+        {
+          "time": 220.0,
+          "queue": 11
+        },
+        {
+          "time": 230.0,
+          "queue": 12
+        },
+        {
+          "time": 240.0,
+          "queue": 12
+        },
+        {
+          "time": 250.0,
+          "queue": 13
+        },
+        {
+          "time": 260.0,
+          "queue": 13
+        },
+        {
+          "time": 270.0,
+          "queue": 14
+        },
+        {
+          "time": 280.0,
+          "queue": 14
+        },
+        {
+          "time": 290.0,
+          "queue": 15
+        },
+        {
+          "time": 300.0,
+          "queue": 14
+        },
+        {
+          "time": 310.0,
+          "queue": 14
+        },
+        {
+          "time": 320.0,
+          "queue": 13
+        },
+        {
+          "time": 330.0,
+          "queue": 13
+        },
+        {
+          "time": 340.0,
+          "queue": 12
+        },
+        {
+          "time": 350.0,
+          "queue": 12
+        },
+        {
+          "time": 360.0,
+          "queue": 11
+        },
+        {
+          "time": 370.0,
+          "queue": 11
+        },
+        {
+          "time": 380.0,
+          "queue": 10
+        },
+        {
+          "time": 390.0,
+          "queue": 10
+        },
+        {
+          "time": 400.0,
+          "queue": 9
+        },
+        {
+          "time": 410.0,
+          "queue": 9
+        },
+        {
+          "time": 420.0,
+          "queue": 8
+        },
+        {
+          "time": 430.0,
+          "queue": 8
+        },
+        {
+          "time": 440.0,
+          "queue": 7
+        },
+        {
+          "time": 450.0,
+          "queue": 7
+        },
+        {
+          "time": 460.0,
+          "queue": 6
+        },
+        {
+          "time": 470.0,
+          "queue": 6
+        },
+        {
+          "time": 480.0,
+          "queue": 5
+        }
+      ]
+    }
+  ],
+  "recommendation": "Se recomienda alternativa 1: capacidad: 30 de 30 camiones completados, espera media de 35.00 min y costo de jornada de USD 542.00. La espera disminuye 83.9% frente a la situación inicial. Se prioriza completar camiones y después el menor costo.",
+  "prediction": "Con estas condiciones se estima completar 30 camiones durante 8.0 horas.",
+  "limitation": "La reducción de servicio del 20% es un supuesto de mejora; su inversión no está incluida. Validar viabilidad y costos antes de decidir."
+}

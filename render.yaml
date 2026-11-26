@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: dockflow-ai
+    runtime: python
+    plan: free
+    buildCommand: bash build.sh
+    startCommand: bash start.sh
+    healthCheckPath: /health/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.9
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DOCKFLOW_PRODUCTION
+        value: "1"
+      - key: DATABASE_URL
+        sync: false
+      - key: DOCKFLOW_SERVICE_TOKEN
+        generateValue: true
